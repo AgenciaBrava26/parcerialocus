@@ -215,26 +215,52 @@ h2 em{font-style:normal;color:var(--az)}
 </div>
 </div></section>
 <style>
-.bar{display:flex;height:120px;border-radius:24px;overflow:hidden;background:var(--cl);margin:10px 0 26px}
-.seg{display:flex;flex-direction:column;justify-content:flex-end;padding:18px 22px;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1);overflow:hidden;white-space:nowrap}
-.seg b{font:800 24px Outfit}.seg small{font-size:14px;opacity:.8}
-.s1{background:var(--az);color:#fff}.s2{background:var(--lima);color:var(--ink);transition-delay:.35s}
-.bar.on .s1{width:50%}.bar.on .s2{width:50%}
-.fee{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:var(--ink);color:#fff;border-radius:22px;padding:26px 30px}
-.fee .t{font:800 22px Outfit;color:var(--lima)}
-.fee p{color:#cfcbe8}
-.nota{margin-top:18px;font-size:14.5px;color:var(--txt)}
-@media (max-width:900px){.fee{grid-template-columns:1fr}.bar{height:150px}}
+.pk{display:inline-flex;background:#fff;border:1px solid var(--ln);border-radius:999px;padding:5px;gap:4px;margin-bottom:18px}
+.pk button{font:700 14px Inter;border:0;background:none;color:var(--txt);padding:10px 18px;border-radius:999px;cursor:pointer;transition:.2s}
+.pk button.at{background:var(--ink);color:#fff}
+.sim{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:stretch}
+.cx{background:#fff;border:1px solid var(--ln);border-radius:24px;padding:26px}
+.cx .top2{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.cx .top2 span{font-size:14px;color:var(--txt)}.cx .top2 b{font:800 30px Outfit}
+.bar{display:flex;height:110px;border-radius:18px;overflow:hidden;background:var(--cl)}
+.seg{display:flex;flex-direction:column;justify-content:flex-end;padding:14px 18px;width:0;transition:width 1s cubic-bezier(.2,.7,.2,1);overflow:hidden;white-space:nowrap}
+.seg b{font:800 24px Outfit}.seg small{font-size:13px;opacity:.85}
+.s1{background:var(--az);color:#fff}.s2{background:var(--lima);color:var(--ink)}
+.lin{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--ln);font-size:15px;color:var(--txt)}
+.lin b{color:var(--ink);font-weight:700}
+.tot{background:var(--ink);color:#fff;border-radius:24px;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.tot .k{color:var(--lima)}
+.tot .v{font:900 clamp(40px,4.4vw,58px)/1 Outfit;margin:14px 0 8px;color:var(--lima)}
+.tot p{color:#cfcbe8;font-size:14.5px}
+.tot .fee{margin-top:18px;padding-top:16px;border-top:1px solid #2a2550;font-size:14px;color:#cfcbe8}
+.tot .fee b{color:#fff}
+.nota{margin-top:16px;font-size:14px;color:var(--txt);max-width:900px}
+.ex{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1.5px dashed var(--az);border-radius:20px;padding:18px 22px;margin-bottom:18px}
+.ex .tg{flex:none;background:var(--az);color:#fff;font:700 11px "JetBrains Mono";letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:6px;margin-top:2px}
+.ex p{font-size:16px;color:var(--ink)}
+.ex p em{font-style:normal;font-weight:800;font-family:Outfit;color:var(--az)}
+.ex p span{color:var(--txt);font-size:13.5px}
+@media (max-width:900px){.sim{grid-template-columns:1fr}}
 </style>
 <section class="soft" id="modelo"><div class="w">
 <div class="k rv">04 · Modelo híbrido</div>
 <h2 class="rv d1">Uma parte do cachê em registro. <em>A diferença em dinheiro.</em></h2>
-<div class="bar rv d2" id="bar">
-<div class="seg s1"><b>Registro</b><small>Feito pela Locus para o creator</small></div>
-<div class="seg s2"><b>Dinheiro</b><small>A diferença para fechar o cachê</small></div>
+<div class="pk rv d1" role="tablist"><button class="at" data-p="0">Pacote profissional</button><button data-p="1">Pacote completo</button></div>
+<div class="ex rv d1"><span class="tg">Exemplo</span><p>Uma confeiteira com marca própria, a <em>Doce da Vó®</em>, cachê de <b>R$ 5.000</b>. Ela faz a publi contando por que registrou a marca, recebe o registro feito pela Locus e a diferença em dinheiro. <span>Nome ilustrativo.</span></p></div>
+<div class="sim rv d2">
+<div class="cx">
+<div class="top2"><span>Cachê da Doce da Vó®</span><b>R$ 5.000</b></div>
+<div class="bar" id="bar"><div class="seg s1" id="sg1"><b id="v1">R$ 2.078</b><small>Registro feito pela Locus</small></div><div class="seg s2" id="sg2"><b id="v2">R$ 2.922</b><small>Diferença em dinheiro</small></div></div>
+<div class="lin" style="margin-top:12px"><span>Registro, 1 processo</span><b id="l1">R$ 2.078</b></div>
+<div class="lin"><span>Diferença em dinheiro para o creator</span><b id="l2">R$ 2.922</b></div>
+<div class="lin" style="border:0"><span>Fee da Brava, 30% sobre o cachê</span><b>R$ 1.500</b></div>
 </div>
-<div class="fee rv d3"><div class="t">+ Fee Brava</div><p>Curadoria, negociação, contratos, acompanhamento das entregas e liberação do conteúdo para anúncios.</p></div>
-<p class="nota rv d4">A divisão é apresentada creator a creator, junto com a seleção. O cachê varia conforme o perfil.</p>
+<div class="tot">
+<div><div class="k">Total em dinheiro para a Locus</div><div class="v" id="vt">R$ 4.422</div><p>Diferença para o creator + fee da Brava. O registro entra como serviço da própria Locus.</p></div>
+<div class="fee"><b>O fee inclui</b> curadoria, negociação, contratos, acompanhamento das entregas e liberação do conteúdo para anúncios.</div>
+</div>
+</div>
+<p class="nota rv d3">R$ 5.000 é o valor de partida do casting da Brava, citado na nossa conversa. O valor varia por creator.</p>
 </div></section>
 <style>
 .fluxo{display:grid;grid-template-columns:1fr 60px 1fr 60px 1fr;align-items:center}
@@ -332,13 +358,18 @@ h2 em{font-style:normal;color:var(--az)}
 <script>
 {
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.25});
-document.querySelectorAll('.rv,#tl,#fun,#c2,#bar').forEach(el=>io.observe(el));
+document.querySelectorAll('.rv,#tl,#fun,#c2').forEach(el=>io.observe(el));
 const top=document.getElementById('top'),prog=document.getElementById('prog'),links=[...document.querySelectorAll('#nav a')];
 const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
 const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?y/h*100:0)+'%';
 let cur=null;secs.forEach((s,i)=>{if(s.offsetTop-200<=y)cur=i});links.forEach((a,i)=>a.classList.toggle('at',i===cur));
 const sec=document.elementsFromPoint(innerWidth/2,70).find(n=>n.tagName==='SECTION');top.classList.toggle('claro',!!sec&&!sec.matches('.hero,.dark,.final'))};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+const P=[{r:2078,d:2922,t:4422},{r:3200,d:1800,t:3300}],f=n=>'R$ '+n.toLocaleString('pt-BR');
+const bts=[...document.querySelectorAll('.pk button')],g=id=>document.getElementById(id);let vis=false;
+const pinta=k=>{const p=P[k];bts.forEach((b,i)=>b.classList.toggle('at',i===k));g('v1').textContent=g('l1').textContent=f(p.r);g('v2').textContent=g('l2').textContent=f(p.d);g('vt').textContent=f(p.t);if(vis){g('sg1').style.width=p.r/50+'%';g('sg2').style.width=p.d/50+'%'}};
+let pk=0;bts.forEach((b,i)=>b.addEventListener('click',()=>{pk=i;pinta(i)}));
+new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){vis=true;pinta(pk);o.disconnect()}},{threshold:.3}).observe(g('bar'));
 const nomes=['Doce da Vó','Café do Bairro','Ateliê da Bia','Massa Caseira'];
 const nt=document.getElementById('nt'),nome=document.getElementById('nome'),selo=document.getElementById('selo'),st=document.getElementById('st');
 const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
