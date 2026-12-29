@@ -1,4 +1,225 @@
-<div class="a">
-  <p>x</p>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brava × Locus Iuris · Proposta de parceria</title>
+<meta name="description" content="Influência para a Locus Iuris, com o creator certo: curadoria de creators, campanhas no modelo híbrido e uma parceria de indicação com a Brava.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="https://agbrava.com/assets/img/logo-brava-2x.png">
+<meta property="og:title" content="Brava × Locus Iuris · Proposta de parceria">
+<meta property="og:description" content="Influência para a Locus, com o creator certo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#2a00e0;--azul2:#1d00a8;--tinta:#0d0b1a;--cinza:#4d4b5c;--claro:#f3f1fa;--linha:#e2def2;--lima:#d8ff3c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--tinta);font:400 17px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 28px}
+section{min-height:100vh;display:flex;align-items:center;padding:96px 0 64px;scroll-margin-top:0}
+section.alt{background:var(--claro)}
+.eyebrow{font:600 13px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--azul)}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;letter-spacing:-.02em}
+h1{font-size:clamp(44px,6.4vw,84px);line-height:1.02;font-weight:800;margin:16px 0 22px}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.08;font-weight:800;margin:12px 0 30px}
+mark{background:var(--azul);color:#fff;padding:0 .18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--cinza);max-width:720px}
+/* topo */
+.top{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.top img{height:28px;display:block}
+.top nav{display:flex;gap:22px}
+.top nav a{text-decoration:none;font-size:14px;font-weight:600;color:var(--cinza)}
+.top nav a:hover{color:var(--azul)}
+.top .cta{background:var(--azul);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 85% 20%,rgba(42,0,224,.09),transparent 70%),#fff}
+.hero .logo{height:48px;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{border:1.5px solid var(--azul);color:var(--azul);border-radius:999px;padding:8px 18px;font-weight:600;font-size:15px;text-decoration:none;transition:.15s}
+.chip:hover{background:var(--azul);color:#fff}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--claro);border-radius:18px;padding:28px}
+section.alt .card{background:#fff}
+.tag{display:inline-block;background:var(--azul);color:#fff;font:700 12px Inter;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:5px}
+.card h3{font-size:24px;font-weight:700;line-height:1.15;margin:12px 0 10px}
+.card p{color:var(--cinza);font-size:16px}
+.rodape-sec{margin-top:26px;font-size:17px;color:var(--cinza)}
+.rodape-sec b{color:var(--tinta)}
+/* passos curadoria */
+.passo{position:relative;background:#fff;border:1px solid var(--linha);border-radius:18px;padding:26px}
+.passo .n{width:44px;height:44px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font:800 20px Outfit;margin-bottom:16px}
+.passo h3{font-size:22px;font-weight:700;margin-bottom:8px}
+.passo p{font-size:15.5px;color:var(--cinza)}
+.passo.fim{background:var(--azul);border-color:var(--azul);color:#fff}
+.passo.fim .n{background:var(--lima);color:var(--tinta)}
+.passo.fim p{color:#dcd6ff}
+/* tabela recebe */
+.tabela{border-top:2px solid var(--tinta)}
+.linha{display:grid;grid-template-columns:1fr 1.6fr;gap:24px;padding:17px 0;border-bottom:1px solid var(--linha);align-items:center}
+.linha b{font:700 19px Outfit}
+.linha span{color:var(--cinza)}
+.linha.head{font:600 13px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--azul);padding:12px 0}
+/* modelo hibrido */
+.hibrido{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.parte{border-radius:18px;padding:30px;background:#fff;border:1px solid var(--linha)}
+.parte .eyebrow{font-size:12px}
+.parte h3{font-size:26px;font-weight:800;margin:10px 0}
+.parte p{color:var(--cinza);font-size:16px}
+.parte.az{background:var(--azul);border-color:var(--azul);color:#fff}
+.parte.az .eyebrow{color:var(--lima)}.parte.az p{color:#dcd6ff}
+.nota{margin-top:22px;font-size:15px;color:var(--cinza);max-width:860px}
+/* conteudo */
+.cont .num{font:800 44px/1 Outfit;color:var(--azul);margin-bottom:14px}
+/* indicacao */
+.ind{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.seta{border-radius:20px;padding:34px;background:var(--claro)}
+.seta .dir{font:800 15px Outfit;letter-spacing:.04em;color:var(--azul);text-transform:uppercase}
+.seta h3{font-size:30px;font-weight:800;margin:10px 0 12px;line-height:1.1}
+.seta p{color:var(--cinza)}
+.seta.az{background:var(--azul);color:#fff}.seta.az .dir{color:var(--lima)}.seta.az p{color:#dcd6ff}
+.selo{margin-top:22px;display:inline-flex;align-items:center;gap:10px;background:var(--lima);color:var(--tinta);font-weight:700;padding:12px 20px;border-radius:999px}
+/* final */
+.final{background:var(--tinta);color:#fff}
+.final h2{font-size:clamp(38px,5.4vw,70px)}
+.final mark{background:var(--azul)}
+.etapas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 40px}
+.etapa{border:1.5px solid rgba(255,255,255,.22);border-radius:16px;padding:22px}
+.etapa span{font:800 30px Outfit;color:var(--lima)}
+.etapa b{display:block;font-size:17px;margin-top:8px;line-height:1.35}
+.contato{display:flex;flex-wrap:wrap;gap:12px}
+.contato a{background:var(--lima);color:var(--tinta);text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px}
+.contato a.out{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.final .assin{margin-top:46px;display:flex;align-items:center;gap:16px;color:#a9a5c4;font-size:14px}
+.final .assin img{height:30px;filter:invert(1) hue-rotate(180deg) brightness(1.4)}
+@media (max-width:900px){
+.top nav{display:none}
+section{min-height:auto;padding:96px 0 56px}
+.grid3,.grid4,.hibrido,.ind,.etapas{grid-template-columns:1fr}
+.linha{grid-template-columns:1fr;gap:4px}
+.linha.head{display:none}
+}
+.lg{display:block;aspect-ratio:181/76;height:28px;background:url(https://agbrava.com/assets/img/logo-brava-2x.png) no-repeat left center/contain}
+.hero .lg.logo{height:48px}
+.final .assin .lg{height:30px;aspect-ratio:171/72;background-image:url(https://agbrava.com/assets/img/logo-brava-branco-2x.png)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="#inicio"><span class="lg" role="img" aria-label="Brava"></span></a>
+<nav>
+<a href="#partida">Ponto de partida</a>
+<a href="#perfil">Perfil</a>
+<a href="#curadoria">Curadoria</a>
+<a href="#modelo">Modelo híbrido</a>
+<a href="#indicacao">Indicação</a>
+</nav>
+<a class="cta" href="#proximos">Próximos passos</a>
+</div></header>
+<section class="hero" id="inicio"><div class="wrap">
+<span class="lg logo" role="img" aria-label="Brava"></span>
+<div class="eyebrow">Proposta · Brava × Locus Iuris</div>
+<h1>Influência para a Locus, <mark>com o creator certo.</mark></h1>
+<p class="lead">Curadoria aberta de creators, campanhas no modelo híbrido e uma parceria de indicação entre a Brava e a Locus.</p>
+<div class="chips">
+<a class="chip" href="#curadoria">Curadoria</a>
+<a class="chip" href="#modelo">Registro + dinheiro</a>
+<a class="chip" href="#conteudo">TikTok e anúncios</a>
+<a class="chip" href="#indicacao">Indicação</a>
 </div>
-<style>.a{b:c}</style>
+</div></section>
+<section id="partida"><div class="wrap">
+<div class="eyebrow">01 · O ponto de partida</div>
+<h2>A Locus quer voltar à influência. <mark>Com o creator certo.</mark></h2>
+<div class="grid3">
+<div class="card"><span class="tag">Histórico</span><h3>Influência já deu resultado</h3><p>Em 2020 e 2021, a influência trouxe os maiores faturamentos da Locus.</p></div>
+<div class="card"><span class="tag">O desafio</span><h3>Escolher bem e pagar o justo</h3><p>Depois de um período só com permutas, o receio é contratar creator sem fit ou acima do preço.</p></div>
+<div class="card"><span class="tag">O público</span><h3>Quem tem marca própria</h3><p>Empreendedores com negócio próprio, com foco em alimentação e abertura para testar outros nichos.</p></div>
+</div>
+</div></section>
+<section class="alt" id="perfil"><div class="wrap">
+<div class="eyebrow">02 · Quem vamos buscar</div>
+<h2>O perfil vem primeiro, <mark>o nome vem depois.</mark></h2>
+<div class="grid3">
+<div class="card"><span class="tag">Prioridade</span><h3>Alimentação</h3><p>O nicho principal da Locus: creators com negócio próprio ou que falam com quem tem, de preferência com loja física.</p></div>
+<div class="card"><span class="tag">Teste</span><h3>Outros nichos</h3><p>Abertura para testar, como na campanha com influenciadoras de pousadas, que deu muito resultado.</p></div>
+<div class="card"><span class="tag">Oportunidade</span><h3>TikTok Shop</h3><p>Creators que falam com quem está lançando marca agora e ainda não pensou em registro.</p></div>
+</div>
+<p class="rodape-sec"><b>O ponto em comum:</b> um nome artístico, uma marca ou um produto que ainda possa ser protegido pela Locus.</p>
+</div></section>
+<section id="curadoria"><div class="wrap">
+<div class="eyebrow">03 · Como funciona a curadoria</div>
+<h2>Duas fontes de creators, <mark>uma seleção só.</mark></h2>
+<div class="grid4">
+<div class="passo"><div class="n">1</div><h3>Casting da Brava</h3><p>Começamos pelos creators que já são da casa e têm fit com a Locus.</p></div>
+<div class="passo"><div class="n">2</div><h3>Campanha aberta</h3><p>Abrimos a campanha no nosso banco, com mais de 500 talentos, sem valor definido.</p></div>
+<div class="passo"><div class="n">3</div><h3>Análise</h3><p>Avaliamos cada inscrito, caso a caso: público, números, preço e o que há para registrar.</p></div>
+<div class="passo fim"><div class="n">4</div><h3>Locus escolhe</h3><p>A Locus recebe a seleção e aprova quem entra. Nada é contratado antes disso.</p></div>
+</div>
+</div></section>
+<section class="alt" id="recebe"><div class="wrap">
+<div class="eyebrow">03 · O que a Locus recebe</div>
+<h2>Cada creator chega <mark>com o porquê.</mark></h2>
+<div class="tabela">
+<div class="linha head"><div>Informação</div><div>O que ela responde</div></div>
+<div class="linha"><b>Métricas e público</b><span>Ele fala com o empreendedor que a Locus quer alcançar?</span></div>
+<div class="linha"><b>O que pode ser registrado</b><span>Existe nome, marca ou produto sem proteção?</span></div>
+<div class="linha"><b>Preço e formato</b><span>O valor está coerente com o que ele entrega?</span></div>
+<div class="linha"><b>Divisão do pagamento</b><span>Quanto entra em registro e quanto em dinheiro?</span></div>
+<div class="linha"><b>Nossa recomendação</b><span>Por que vale a pena testar esse perfil?</span></div>
+</div>
+<p class="rodape-sec">Assim a Locus decide com critério, <b>sem pagar acima do preço nem contratar alguém sem fit.</b></p>
+</div></section>
+<section id="modelo"><div class="wrap">
+<div class="eyebrow">04 · Modelo híbrido</div>
+<h2>Uma parte em registro, <mark>a diferença em dinheiro.</mark></h2>
+<div class="hibrido">
+<div class="parte"><div class="eyebrow">Em registro</div><h3>O registro do creator</h3><p>Parte do cachê é paga com o registro feito pela Locus: o nome, a marca ou o produto do próprio creator.</p></div>
+<div class="parte"><div class="eyebrow">Em dinheiro</div><h3>A diferença do cachê</h3><p>O que falta para fechar o cachê combinado vai em dinheiro para o creator.</p></div>
+<div class="parte az"><div class="eyebrow">Fee da Brava</div><h3>Tudo pronto para publicar</h3><p>Curadoria, negociação, contratos, acompanhamento das entregas e liberação do conteúdo para anúncios.</p></div>
+</div>
+<p class="nota">A divisão entre registro e dinheiro é apresentada creator a creator, junto com a seleção. O cachê varia conforme o perfil.</p>
+</div></section>
+<section class="alt cont" id="conteudo"><div class="wrap">
+<div class="eyebrow">05 · O conteúdo</div>
+<h2>Uma publi que também <mark>vira anúncio.</mark></h2>
+<div class="grid3">
+<div class="card"><div class="num">01</div><h3>Publi</h3><p>O creator conta, do jeito dele, por que proteger o próprio nome. No Instagram, no TikTok ou nos dois.</p></div>
+<div class="card"><div class="num">02</div><h3>Anúncio</h3><p>Com autorização de uso, a Locus impulsiona o conteúdo, como já faz hoje no Meta Ads.</p></div>
+<div class="card"><div class="num">03</div><h3>TikTok</h3><p>Um teste direcionado a quem está abrindo loja ou lançando marca no TikTok Shop.</p></div>
+</div>
+<p class="rodape-sec">Formatos, quantidade de entregas e prazo de uso são definidos por campanha. A verba de mídia é da Locus.</p>
+</div></section>
+<section id="indicacao"><div class="wrap">
+<div class="eyebrow">06 · Parceria de indicação</div>
+<h2>A Brava indica, a Locus indica, <mark>os dois ganham.</mark></h2>
+<div class="ind">
+<div class="seta az"><div class="dir">Brava → Locus</div><h3>Marcas que precisam de registro</h3><p>A Brava recebe com frequência marcas que estão nascendo no TikTok Shop, ainda criando nome, logo e embalagem. É a hora certa de falar de registro.</p></div>
+<div class="seta"><div class="dir">Locus → Brava</div><h3>Clientes que querem crescer</h3><p>Empreendedores atendidos pela Locus que querem trabalhar com creators ou entrar no TikTok Shop.</p></div>
+</div>
+<div class="selo">⚡ Comissão nos dois sentidos, a cada indicação fechada</div>
+<p class="nota">O percentual é combinado caso a caso, conforme o tamanho da marca e a quantidade de registros.</p>
+</div></section>
+<section class="final" id="proximos"><div class="wrap">
+<div class="eyebrow" style="color:var(--lima)">Próximos passos</div>
+<h2>Alinhar o perfil, abrir a campanha e <mark>escolher juntos.</mark></h2>
+<div class="etapas">
+<div class="etapa"><span>1</span><b>Call para fechar perfil, verba e comissão</b></div>
+<div class="etapa"><span>2</span><b>Abertura da campanha e curadoria</b></div>
+<div class="etapa"><span>3</span><b>Seleção para a Locus aprovar</b></div>
+<div class="etapa"><span>4</span><b>Contrato, registro e publicação</b></div>
+</div>
+<div class="contato">
+<a href="https://wa.me/5521994794790" target="_blank" rel="noopener">WhatsApp (21) 99479-4790</a>
+<a class="out" href="mailto:contato@agbrava.com">contato@agbrava.com</a>
+<a class="out" href="https://www.instagram.com/ag.brava/" target="_blank" rel="noopener">@ag.brava</a>
+</div>
+<div class="assin"><span class="lg" role="img" aria-label="Brava"></span> Agência Brava · multi-talentos, multi-nichos</div>
+</div></section>
+</body>
+</html>
